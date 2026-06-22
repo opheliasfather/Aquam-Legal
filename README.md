@@ -12,7 +12,7 @@ After GitHub Pages is live:
 ## Publish (one-time)
 
 1. In **GitHub Desktop**, click **Publish repository** → name `Aquam-Legal` → Public.
-2. On GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
-3. Push to `main` (or wait for the workflow after publish).
+2. On GitHub: **Settings → Pages → Build and deployment → Branch: `gh-pages` / `/ (root)`**.
+3. Push to `main` (workflow publishes to `gh-pages` automatically).
 
-The workflow in `.github/workflows/pages.yml` deploys automatically on every push to `main`.
+The workflow in `.github/workflows/pages.yml` deploys on every push to `main`.
